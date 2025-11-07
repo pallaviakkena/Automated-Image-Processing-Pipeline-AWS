@@ -1,0 +1,25 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system files (Windows/macOS)
+Thumbs.db
+.DS_Store
+
+# Ignore environment or credential files
+.env
+*.pem
+*.key
+credentials.json
+
+# Ignore input/output image folders (optional)
+sample-input/
+sample-output/
+raw-images/
+processed-images/
+
+# Ignore temp files or logs
+*.log
+logs/
